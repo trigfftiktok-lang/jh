@@ -1,0 +1,12 @@
+{
+  "brand": "ATH CHEAT",
+  "sdkVersion": "1.1.2",
+  "apiBaseUrl": "https://athcheat.shop",
+  "verifyEndpoint": "/api/sdk/verify",
+  "packageName": "ATH ELITE",
+  "packageToken": "e9034821d8ba995e400eb997e78ac215740b44a5925d0644268aae69ec7ac257",
+  "bundleId": "com.ath.ios",
+  "maxDevices": 1,
+  "injectPolicy": "allowed",
+  "maxDylibs": 3
+}
